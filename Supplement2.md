@@ -1,4 +1,4 @@
-Following table is a supplement to our paper: Jung-Been Lee, Taek Lee, Hoh Peter In, "Topic Modeling-based Warning Prioritization from Changesets of Software Repository", Journal of Computer Science and Technology, 2020
+Following table is a supplement to our paper: Jung-Been Lee, Taek Lee, Hoh Peter In, "Topic Modeling-based Warning Prioritization from Changesets of Software Repository", _Journal of Computer Science and Technology_, 2020
 
 # Area Under the WDR Curve for Prioritization Techniques for All Subjects
 
